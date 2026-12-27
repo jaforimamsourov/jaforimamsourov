@@ -1,65 +1,75 @@
-<p align="center">
-  <img src="./assets/image.jpg" width="180" alt="Jafor Imam Sowrov" />
+<div align="center">
+
+<!-- Add your own portrait at assets/profile.jpg and keep this path unchanged. -->
+<img src="./assets/profile.jpg" alt="Jafor Imam Sowrov" width="170" style="border-radius: 50%;" />
+
+# Hey, I'm Jafor Imam Sowrov 👋
+
+### Programmer · AI-Powered Web Developer
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=800&color=39D98A&center=true&vCenter=true&width=650&lines=Building+ideas+into+digital+experiences;Learning+Python+%26+Backend+Development;Exploring+AI-powered+web+technologies;Always+learning.+Always+building." alt="Typing introduction" />
+
+<p>
+  <a href="https://jaforimamsowrov.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-101820?style=for-the-badge&logo=vercel&logoColor=39D98A" alt="Portfolio" /></a>
+  <a href="mailto:your-email@example.com"><img src="https://img.shields.io/badge/Email-Contact-101820?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>
 </p>
 
-<h1 align="center">Hi, I'm Jafor Imam Sowrov 👋</h1>
-
-<h3 align="center">Aspiring Python Developer | Backend Development Enthusiast</h3>
-
-<p align="center">
-  I'm passionate about programming, web development, and exploring new technologies. I enjoy learning by building projects, solving problems, and improving my development skills.
-</p>
+</div>
 
 ---
 
-### 🚀 About Me
+## `whoami` — About Me
 
-- 🐍 Learning Python Programming and Backend Development.
-- 🌐 Building web applications using Flask.
-- 🗄️ Exploring PostgreSQL and SQL.
-- 🤖 Interested in AI Automation.
-- 💡 Enjoy creating practical projects and learning new technologies.
+I'm a programmer interested in building useful, modern digital products. I enjoy turning ideas into websites and web applications, exploring AI-assisted development, and strengthening my backend development skills.
 
-### 🛠️ Technical Skills
+- 💻 Interested in web development and backend engineering
+- 🤖 Exploring AI-powered development workflows and tools
+- 🐍 Learning and building with Python
+- 🗄️ Practicing database design and PostgreSQL
+- 🚀 Focused on continuous learning and practical projects
 
-**Languages & Database**
-- Python
-- SQL
-- PostgreSQL
-- HTML
-- CSS
+## Tech & Tools
 
-**Frameworks & Tools**
-- Flask
-- Git & GitHub
-- VS Code
-- React
-- TypeScript
-- Tailwind CSS
+<p>
+  <img src="https://img.shields.io/badge/Python-101820?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />
+  <img src="https://img.shields.io/badge/HTML5-101820?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-101820?style=for-the-badge&logo=css3&logoColor=1572B6" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-101820?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/PostgreSQL-101820?style=for-the-badge&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Git-101820?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-101820?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub" />
+</p>
 
-### 📌 Featured Projects
+## What I'm Working On
 
-- **Personal Portfolio:** [Visit Website](https://jaforimamsowrov.vercel.app)
-- **BM IT Solution – CRM & Lead Collection:** [View Project](https://bmitsolution-bd.vercel.app/)
-- **BM IT Solutions – Company Website:** [View Website](https://bm-digital-studio.vercel.app/)
-- **Visa Point:** [View Website](https://visapoint.vercel.app/)
-- **Sagoriya Mart:** [View Website](https://sagoriya-mart-webapp.vercel.app/)
+- Building websites and web applications with AI-assisted tools
+- Improving my Python and backend development fundamentals
+- Practicing PostgreSQL, relational database design, and SQL
+- Creating practical projects that solve real problems
 
-### 🎯 Current Goals
+## Featured Project
 
-- Strengthen my Python programming skills.
-- Improve backend development knowledge.
-- Learn database management with PostgreSQL.
-- Build useful and practical applications.
-- Explore AI and automation technologies.
+### BM IT Solution — Web Application
 
-### 🤝 Connect With Me
+A web application project created for BM IT Solution.
 
-- **Portfolio:** [jaforimamsowrov.vercel.app](https://jaforimamsowrov.vercel.app)
-- **LinkedIn:** [Connect with me](YOUR_LINKEDIN_PROFILE_URL)
-- **GitHub:** [@jaforimamsourov](https://github.com/jaforimamsourov)
-- **Email:** [jaforimamsowrov@gmail.com](mailto:jaforimamsowrov@gmail.com)
+[Open project](https://bm-digital-studio.vercel.app/) · [CRM / Lead Management App](https://bmitsolution-bd.vercel.app/)
 
 ---
 
-<p align="center">⭐ Thanks for visiting my profile!</p>
+## Connect With Me
+
+<p>
+  <a href="https://jaforimamsowrov.vercel.app/"><img src="https://img.shields.io/badge/Website-101820?style=for-the-badge&logo=googlechrome&logoColor=39D98A" alt="Website" /></a>
+  <!-- Add your real social profile URLs before enabling these badges. -->
+  <!-- <a href="https://www.linkedin.com/in/YOUR-USERNAME/"><img src="https://img.shields.io/badge/LinkedIn-101820?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a> -->
+  <!-- <a href="https://github.com/YOUR-USERNAME"><img src="https://img.shields.io/badge/GitHub-101820?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub" /></a> -->
+</p>
+
+<div align="center">
+
+**“Turning curiosity into code, and ideas into reality.”**
+
+<sub>Thanks for visiting my profile. Feel free to explore my work!</sub>
+
+</div>
