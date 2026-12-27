@@ -10,8 +10,8 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=800&color=39D98A&center=true&vCenter=true&width=650&lines=Building+ideas+into+digital+experiences;Learning+Python+%26+Backend+Development;Exploring+AI-powered+web+technologies;Always+learning.+Always+building." alt="Typing introduction" />
 
 <p>
-  <a href="https://jaforimamsowrov.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-101820?style=for-the-badge&logo=vercel&logoColor=39D98A" alt="Portfolio" /></a>
-  <a href="mailto:your-email@example.com"><img src="https://img.shields.io/badge/Email-Contact-101820?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>
+  <a href="https://jaforimamsowrov.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-101820?style=for-the-badge&logo=vercel&logoColor=39D98A" alt="Portfolio" /></a>
+  <a href="mailto:jaforimamsowrov@gmail.com"><img src="https://img.shields.io/badge/Email-101820?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>
 </p>
 
 </div>
@@ -47,74 +47,42 @@ I'm a programmer interested in building useful, modern digital products. I enjoy
 - Practicing PostgreSQL, relational database design, and SQL
 - Creating practical projects that solve real problems
 
+## Featured Project
 
 ## 🚀 Featured Projects
 
-A selection of projects I've built with modern technologies, AI-powered tools, and creative problem-solving.
+Here are some projects I've built using modern web technologies and AI-powered development tools.
 
-### 🌐 1. BM Digital Studio
-
+### 1. BM Digital Studio
 A professional digital agency website developed for BM IT Solution.
 
-<p align="center">
-  <a href="https://bm-digital-studio.vercel.app/">
-    <img src="https://placehold.co/900x450/071a16/20d9a0?text=BM+Digital+Studio"
-         alt="BM Digital Studio Preview" width="100%">
-  </a>
-</p>
+- **Tech:** Lovable AI, Web Development
+- 🔗 [Visit Now](https://bm-digital-studio.vercel.app/)
 
-- **Category:** Business Website
-- **Tools:** Lovable AI, Web Development
-- **Live Demo:** [Visit Website](https://bm-digital-studio.vercel.app/)
-
----
-
-### 📊 2. BM IT Solution CRM
-
+### 2. BM IT Solution CRM
 A personalized CRM and lead collection application designed to manage leads and streamline business workflows.
 
-<p align="center">
-  <a href="https://bmitsolution-bd.vercel.app/">
-    <img src="https://placehold.co/900x450/071a16/20d9a0?text=BM+IT+Solution+CRM"
-         alt="BM IT Solution CRM Preview" width="100%">
-  </a>
-</p>
+- **Tech:** Lovable AI, CRM, Web Application Development
+- 🔗 [Visit Now](https://bmitsolution-bd.vercel.app/)
 
-- **Category:** CRM & Lead Management
-- **Tools:** Lovable AI, Web Application Development
-- **Live Demo:** [Visit Application](https://bmitsolution-bd.vercel.app/)
-
----
-
-### 🛍️ 3. JAM Store
-
+### 3. Sagoriya Mart
 An e-commerce initiative focused on gadgets, toys, mobile accessories, and household products.
 
-<p align="center">
-  <a href="https://www.facebook.com/jamstore.bd">
-    <img src="https://placehold.co/900x450/071a16/20d9a0?text=JAM+Store"
-         alt="JAM Store Preview" width="100%">
-  </a>
-</p>
-
-- **Category:** E-commerce
-- **Focus:** Online Shopping & Product Management
-- **Facebook:** [Visit JAM Store](https://www.facebook.com/jamstore.bd)
+- **Tech:** Node.JS, Typescript, Firebase, Google AI Studio
+- 🔗 [Visit Now](https://sagoriya-mart-webapp.vercel.app/)
 
 ---
 
-<p align="center">
-  <b>💡 More projects coming soon!</b><br>
-  <i>Learn. Build. Repeat.</i>
-</p>
+💡 More projects coming soon! Always learning, building, and improving.
 
 ## Connect With Me
 
 <p>
   <a href="https://jaforimamsowrov.vercel.app/"><img src="https://img.shields.io/badge/Website-101820?style=for-the-badge&logo=googlechrome&logoColor=39D98A" alt="Website" /></a>
-  <!-- Add your real social profile URLs before enabling these badges. -->
   <a href="https://www.linkedin.com/in/jaforimamsowrov/"><img src="https://img.shields.io/badge/LinkedIn-101820?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
   <a href="https://github.com/jaforimamsourov"><img src="https://img.shields.io/badge/GitHub-101820?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub" /></a>
+  <a href="https://facebook.com/jaforimamsowrov"><img src="https://img.shields.io/badge/facebook-101820?style=for-the-badge&logo=facebook&logoColor=FFFFFF" alt="Facebook" /></a>
+  <a href="https://www.instagram.com/jafor.imam_sowrov/"><img src="https://img.shields.io/badge/instagram-101820?style=for-the-badge&logo=instagram&logoColor=FFFFFF" alt="Instagram" /></a>
 </p>
 
 <div align="center">
