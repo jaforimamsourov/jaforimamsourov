@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Add your own portrait at assets/profile.jpg and keep this path unchanged. -->
-<img src="./assets/profile.jpg" alt="Jafor Imam Sowrov" width="170" style="border-radius: 50%;" />
+<img src="/profile-img.svg" alt="Jafor Imam Sowrov" width="170" style="border-radius: 50%;" />
 
 # Hey, I'm Jafor Imam Sowrov 👋
 
